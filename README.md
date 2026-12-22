@@ -6,7 +6,8 @@ ZSERVER4D是一套高级通讯系统的地基平台，它偏向于开发工艺�
 
 **注意：ZS以后不再维护(见ZNet中的说明)，更新请转ZNet（自带ZS升级程序，可一键升级到ZNet）** https://github.com/PassByYou888/ZNet
 
- 
+---
+
 ## 功能
 
 **ZServer4D为SAAS自动化群集构建的基础支持库**，详见 https://github.com/PassByYou888/zCloud
@@ -47,11 +48,15 @@ ZServer4D的前后台均支持苹果要求的IPV6审核条件，支持AAAA,A记�
 
 内置NoSQL并行化内核，良好支持大数据，良好支持聚类分析，支持分布式数据库负载，支持分布式数据查询结果汇集（NoSQL技术体系从11月初开始一直处于整理中，工程较大，可能短期不能完成，但是未来会以开源形式为Delphi国内带来前沿的数据库支持体系）
 
+---
+
 ## 开发平台支持
 
 - Delphi及IDE要求：Delphi Rad studio XE10.3.1 or Last
 - FPC编译器支持:FPC3.0.4 or last,可参看本项目随附的[IOT入手指南](https://github.com/PassByYou888/ZServer4D/blob/master/Documents/%E5%85%A5%E6%89%8BIOT%E7%9A%84%E5%AE%8C%E5%85%A8%E6%94%BB%E7%95%A5.pdf)将FPC升级至github最新的版本
 - CodeTyphon 6.0 or last（尽量使用Online更新到最新的Cross工具链+相关库）
+
+---
 
 ## 平台支持，test with Delphi 10.3 update 2 and FPC 3.0.4
 
@@ -69,6 +74,8 @@ ZServer4D的前后台均支持苹果要求的IPV6审核条件，支持AAAA,A记�
 - Raspberry Pi 3 Debian linux armv7 desktop,only fpc 3.0.4,test passed.
 - wince(arm eabi hard flaot),windows 10 IOT,only fpc 3.3.1,test passed.
 
+---
+
 ## CPU架构支持，test with Delphi 10.3 update 2 and FPC 3.0.4
 
 - MIPS(fpc-little endian), soft float, test pass on QEMU 
@@ -80,6 +87,7 @@ ZServer4D的前后台均支持苹果要求的IPV6审核条件，支持AAAA,A记�
 - ARM(fpc-arm32-eabi,hard float):ARMV6,ARMV6K,ARMV6T2,ARMV6Z,ARMV6M,ARMV7,ARMV7A,ARMV7R,ARMV7M,ARMV7EM
 - ARM(fpc-arm64-eabi,hard float):ARMV8，aarch64
 
+---
 
 ## 文档
 
@@ -167,6 +175,7 @@ ZServer4D的前后台均支持苹果要求的IPV6审核条件，支持AAAA,A记�
 
 [库说明](https://github.com/PassByYou888/ZServer4D/blob/master/Documents/ZServer4D%E5%8D%95%E5%85%83%E5%BA%93%E8%AF%B4%E6%98%8E.pdf)
 
+---
 
 ## 通讯接口支持(开发平台需求 Delphi Rad studio 10.2或则更高版本，低版本不支持)
 
@@ -189,6 +198,7 @@ ZServer4D的前后台均支持苹果要求的IPV6审核条件，支持AAAA,A记�
  
 (Open source) https://github.com/ymofen/diocp-v5
 
+---
 
 ## 通讯接口支持(FreePascal 3.0.4 or last with Lazarus，低版本不支持)
 
@@ -198,11 +208,13 @@ synapse是支持ssl的优秀开源项目
 
 在ZServer4D中使用Synapse的最大连接数被限制为100.
 
+---
 
 ## 关于5G后台：万兆以太
 
 万兆以太构建多使用**CompleteBuffer**机制即可,该机制可以适应未来5G的后台场景,视频+图片+大文件，均可平滑过度至5G，无需改动
 
+---
 
 ## 关于物联网IoT平台
 
@@ -210,6 +222,7 @@ ZServer4D对IoT平台的开发要求必须使用FPC编译器，ZServer4D对物�
 
 关于IoT平台的开发测试机：本文提及到的IOT开发板都可以通过网购获取，自己动手diy Linux需要一定的耐心，懒人建议使用CodeTyphon，或则直接apt安装内置的fpc+Lazarus
 
+---
 
 ## 关于处理机架构和大小端字节序
 
@@ -217,6 +230,7 @@ ZServer4D对IoT平台的开发要求必须使用FPC编译器，ZServer4D对物�
 
 大端字节序的典型场景：比如在Indy的通讯接口中，我们发送Integer时，如果打开转换参数，它会被转换成大端字节序。
 
+---
 
 ## 关于内存泄漏
 
@@ -237,7 +251,7 @@ ZServer4D内置的客户端接口，某些库采用的是用完抛弃的设计�
 
 **在ZServer4D中所捆绑的类，包括编解码，链表，数据库，均无内存泄漏**
 
-
+---
 
 ## 关于压力测试
 
@@ -245,6 +259,7 @@ ZServer4D内置的客户端接口，某些库采用的是用完抛弃的设计�
 
 压力测试如果链接超过6万，Windows系统会自动关闭侦听端口，具体原因不详，压测请尽量保持在6万以内，超过6万服务器侦听端口会自动关闭，只需要将服务器重开一次即可
 
+---
 
 ## 关于切入和使用
 
@@ -255,6 +270,8 @@ ZServer4D是系统化的生产工艺地基，它并不像VCL那样傻瓜，可�
 **注意：2020/12月期间项目繁多，我在项目开发中使用10.3.3在ARM平台ARC会自动释放我的变量，调试一天无解。如果使用ZS开发手机，请换10.4或则以后的版本。开发Win32/Linux可以继续使用现有工具**
 
 **在linux使用fpc时需要外挂一个MM库，jemalloc/tcmalloc均可，自行编译接口**
+
+---
 
 ## 技术方向建议
 
@@ -269,9 +286,13 @@ ZServer4D是系统化的生产工艺地基，它并不像VCL那样傻瓜，可�
 
 by.qq600585
 
+---
+
 ## SAAS体系与Delphi11支持
 
 - SAAS支持体系详见 https://github.com/PassByYou888/zCloud
+
+---
 
 ## 最后更新日志
 
@@ -280,6 +301,8 @@ by.qq600585
 - BigStream的文件转存机制：如果BigStream在队列中，同时它达到了尺寸要求，并且它的类型为TMemoryStream/TMemoryStream64，启动转存机制
 - 新增一个标准三层范式，以名片的增删查改为中心功能：DBService->InternetService->Client ，该Demo也包括了服务器间通讯的事件桥机制Demo，我在代码中已备注中文
 - 新增2个OrderStruct相关Demo，同时也演示了多线程的程序范式.
+
+---
 
 ## 前一版本更新
 
@@ -297,6 +320,7 @@ by.qq600585
 
 [更多更新日志](https://github.com/PassByYou888/ZServer4D/update.md)
 
+---
 
 ## 注意
 
@@ -312,12 +336,21 @@ qq群490269542
 
 ---
 
+## 项目依赖关系
+
+- 构建与运行所需的工具链、第三方组件与模型等依赖见上文对应章节。
+- 相关仓库与项目：[ZNet](https://github.com/PassByYou888/ZNet)、[zCloud](https://github.com/PassByYou888/zCloud)、[CoreCipher](https://github.com/PassByYou888/CoreCipher)。
+
+---
+
 ## 技术体系构成
 
 按项目源码文件归类：
 
 - 网络底层与 IO 引擎体系（S03）
 - 基础库体系（S01）
+
+---
 
 ## 代码量统计
 
@@ -340,3 +373,9 @@ qq群490269542
 - DeepSeek（deepseek-v4-pro 白天价）：约 ¥8,789（$1,238）
 - Claude（Claude Sonnet 5.5/5.6）：约 ¥18,911（$2,663）
 - GPT（GPT-6.2 Sol）：约 ¥18,911（$2,663）
+
+---
+
+## 关于作者
+
+**老张（QQ: 600585）** — 独立开发者（PassByYou888），长期维护 Z 系开源项目。项目与反馈：<https://github.com/PassByYou888>。
